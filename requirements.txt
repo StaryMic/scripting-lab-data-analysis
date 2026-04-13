@@ -1,0 +1,4 @@
+psycopg~=3.3.3
+psycopg-binary~=3.3.3 # Needed for psycopg to work.
+numpy~=2.3.4
+matplotlib~=3.10.8

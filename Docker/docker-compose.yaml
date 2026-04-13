@@ -1,0 +1,8 @@
+services:
+  db:
+    build: .
+    container_name: baby-name-db
+    ports:
+      - "5432:5432"
+    expose:
+      - 5432
